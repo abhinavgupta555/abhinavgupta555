@@ -1,54 +1,73 @@
-# Hi, I'm Abhinav Kumar 👋
+<!-- PROFILE BANNER -->
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Abhinav Kumar | AI/ML & Data Science" width="100%" />
+</p>
 
-### AI/ML & Data Science Enthusiast | Python Developer | React
+<h1 align="center">Hey there, I'm Abhinav Kumar 👋</h1>
+<h3 align="center">AI/ML & Data Science Enthusiast · Python Developer · React Learner</h3>
 
-I'm a final-year B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning (expected 2027). I enjoy building practical applications with Python, machine learning, NLP, and Generative AI.
+<p align="center">
+  <a href="https://github.com/abhinav25155"><img src="https://img.shields.io/badge/GitHub-abhinav25155-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Machine%20Learning-6C63FF?style=for-the-badge" alt="AI and machine learning" />
+  <img src="https://img.shields.io/badge/Graduation-2027-0A7EA4?style=for-the-badge" alt="Expected graduation 2027" />
+</p>
 
-- 🔭 Building AI-powered applications and exploring real-world ML use cases.
-- 🌱 Learning and improving my skills in React, Data Science, Machine Learning, Deep Learning, and Generative AI.
-- 💡 Interested in Python development, LLM applications, RAG systems, and intelligent web apps.
-- 🤝 Open to collaborations, internships, and entry-level opportunities.
+---
 
-## 🛠️ Tech Stack
+## 🙋‍♂️ About Me
 
-**Languages:** Python, Java, JavaScript, C
+- 🎓 B.Tech Computer Science & Engineering (AI & ML), expected 2027.
+- 🧠 Interested in Machine Learning, Deep Learning, NLP, Generative AI, LLMs and RAG.
+- 🛠️ I enjoy turning ideas into useful AI-powered applications.
+- 🌱 Currently learning and improving my skills in React and modern web development.
+- 🤝 Open to collaborations, internships and entry-level opportunities.
 
-**Frontend & Backend:** HTML, CSS, React, Flask, REST APIs, Streamlit
+## 🧰 Tech Stack & Tools
 
-**Data Science & Machine Learning:** NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,c,html,css,react,flask,mysql,mongodb,git,github,tensorflow,pytorch&perline=7" alt="Technology icons" />
+</p>
 
-**Deep Learning & AI:** TensorFlow, PyTorch, ANN, CNN, RNN, LSTM, GRU, NLP, Generative AI, LLMs, LangChain, RAG, Agentic AI
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/FAISS-2B579A?style=flat-square" alt="FAISS" />
+  <img src="https://img.shields.io/badge/Groq-000000?style=flat-square" alt="Groq" />
+</p>
 
-**Databases & Tools:** MySQL, MongoDB, SQLite, Git, GitHub
+**Also work with:** REST APIs, ANN, CNN, RNN, LSTM, GRU, NLP, Agentic AI, SQLite, Seaborn and Matplotlib.
 
 ## 🚀 Featured Projects
 
 ### 🎬 Movie Recommendation System
-A content-based movie recommendation application built around a dataset of 50,000+ movies. Uses TF-IDF and cosine similarity, with a Flask REST API and a web interface.
-- **Tech:** Python, Flask, Pandas, Scikit-learn, JavaScript
-- **Repository:** [movie_recomentation](https://github.com/abhinav25155/movie_recomentation)
+A content-based movie recommender built on 50,000+ movies using TF-IDF and cosine similarity, with a Flask REST API and web interface.
+- **Stack:** Python · Flask · Pandas · Scikit-learn · JavaScript
+- **Code:** [View Repository](https://github.com/abhinav25155/movie_recomentation)
 
-### 📄 PDF Q&A RAG Agent
-A Retrieval-Augmented Generation app that lets users upload PDF documents and ask questions grounded in their content.
-- **Tech:** Python, LangChain, Groq, FAISS, Streamlit
+### 📄 PDF Q&A — RAG Agent
+Upload PDF documents and ask questions grounded in their content using document extraction, chunking, embeddings and vector retrieval.
+- **Stack:** Python · LangChain · Groq · FAISS · Streamlit
 
 ### 🤖 AI Chatbot with Groq
-A conversational AI chatbot built with Groq API and Streamlit, with chat history support.
-- **Tech:** Python, Groq API, Streamlit
+A conversational AI chatbot with chat history, built using the Groq API and Streamlit.
+- **Stack:** Python · Groq API · Streamlit
 
-## 🎓 Education
+## 🎓 Education & Certification
 
-**B.Tech – Computer Science & Engineering (AI & ML)**  
-Maharaja Ranjit Singh Punjab Technical University | Expected 2027
+- **B.Tech, Computer Science & Engineering (AI & ML)** — Maharaja Ranjit Singh Punjab Technical University, expected 2027.
+- **Data Science Bootcamp** — Udemy.
 
-## 📜 Certification
+## 📫 Connect With Me
 
-Data Science Bootcamp – Udemy
+<p align="center">
+  <a href="https://github.com/abhinav25155">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20%40abhinav25155-181717?style=for-the-badge&logo=github" alt="Follow on GitHub" />
+  </a>
+</p>
 
-## 🌐 Connect with Me
-
-- GitHub: [@abhinav25155](https://github.com/abhinav25155)
-
----
-
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect.
+<p align="center">
+  ⭐ Thanks for visiting! Feel free to explore my projects and connect.
+</p>
