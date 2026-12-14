@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Abhinav Kumar — AI/ML and Data Science</title><desc id="desc">Developer profile banner with a dark navy gradient and abstract neural network graphics.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset=".55" stop-color="#102a52"/><stop offset="1" stop-color="#28134d"/></linearGradient><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#45d6ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="7"/></filter></defs>
+<rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+<circle cx="1000" cy="155" r="145" fill="#6d5dfc" opacity=".14" filter="url(#glow)"/>
+<g stroke="url(#accent)" stroke-width="2" opacity=".65" fill="none"><path d="M850 75L970 120 1090 65M850 75L900 220 1030 255 1090 65M970 120L1030 255M900 220L1085 185 1090 65"/><path d="M970 120L1085 185"/></g>
+<g fill="#8be9ff"><circle cx="850" cy="75" r="6"/><circle cx="970" cy="120" r="7"/><circle cx="1090" cy="65" r="6"/><circle cx="900" cy="220" r="6"/><circle cx="1030" cy="255" r="7"/><circle cx="1085" cy="185" r="6"/></g>
+<path d="M64 78h74" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+<text x="64" y="145" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="700">ABHINAV KUMAR</text>
+<text x="66" y="190" fill="#a9dcff" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="600">AI / ML  •  DATA SCIENCE  •  PYTHON</text>
+<text x="66" y="232" fill="#d5def0" font-family="Segoe UI,Arial,sans-serif" font-size="18">Building intelligent applications with Machine Learning &amp; Generative AI</text>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#e9e7ff"><rect x="66" y="258" width="125" height="30" rx="15" fill="#ffffff" opacity=".12"/><text x="128" y="278" text-anchor="middle">B.Tech CSE • 2027</text><rect x="202" y="258" width="145" height="30" rx="15" fill="#ffffff" opacity=".12"/><text x="274" y="278" text-anchor="middle">Open to Opportunities</text></g>
+</svg>
