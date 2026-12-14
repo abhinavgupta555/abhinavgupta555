@@ -63,8 +63,17 @@ A conversational AI chatbot with chat history, built using the Groq API and Stre
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/abhinav25155">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20%40abhinav25155-181717?style=for-the-badge&logo=github" alt="Follow on GitHub" />
+  <a href="https://www.linkedin.com/in/abhinav-kumar-iit" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+  <a href="https://x.com/Abhinav15463371" target="_blank">
+    <img src="https://img.shields.io/badge/X-Follow%20Me-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow on X" />
+  </a>
+  <a href="https://www.instagram.com/abhinav_gupta5" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow on Instagram" />
+  </a>
+  <a href="https://github.com/abhinav25155" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20%40abhinav25155-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
   </a>
 </p>
 
