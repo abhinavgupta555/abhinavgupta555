@@ -63,19 +63,11 @@ A conversational AI chatbot with chat history, built using the Groq API and Stre
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abhinav-kumar-iit" target="_blank">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="36" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://x.com/Abhinav15463371" target="_blank">
-    <img src="https://cdn.simpleicons.org/x/000000" width="36" alt="X" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/abhinav_gupta5" target="_blank">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="36" alt="Instagram" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/abhinav25155" target="_blank">
-    <img src="https://cdn.simpleicons.org/github/181717" width="36" alt="GitHub" />
-  </a>
+  <a href="https://www.linkedin.com/in/abhinav-kumar-iit">LinkedIn</a>
+  &nbsp; | &nbsp;
+  <a href="https://x.com/Abhinav15463371">X</a>
+  &nbsp; | &nbsp;
+  <a href="https://www.instagram.com/abhinav_gupta5">Instagram</a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/abhinav25155">GitHub</a>
 </p>
