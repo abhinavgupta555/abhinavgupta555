@@ -64,19 +64,18 @@ A conversational AI chatbot with chat history, built using the Groq API and Stre
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abhinav-kumar-iit" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="36" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://x.com/Abhinav15463371" target="_blank">
-    <img src="https://img.shields.io/badge/X-Follow%20Me-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow on X" />
+    <img src="https://cdn.simpleicons.org/x/000000" width="36" alt="X" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://www.instagram.com/abhinav_gupta5" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow on Instagram" />
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="36" alt="Instagram" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://github.com/abhinav25155" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20%40abhinav25155-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+    <img src="https://cdn.simpleicons.org/github/181717" width="36" alt="GitHub" />
   </a>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting! Feel free to explore my projects and connect.
 </p>
